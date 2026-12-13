@@ -8,7 +8,8 @@ AI agents can load. Contents are Markdown and a few YAML examples: `IPAC-MANIFES
 ## Rules
 
 - This repository is public. Never add a private address, login, personal name or
-  handle, internal note, ticket number or date. Say "Imogen Labs" where an author is
+  handle, internal note or ticket number, and add no date of your own. Dates already
+  required by a specification or an example format stay. Say "Imogen Labs" where an author is
   needed.
 - There is no build or test suite. Before saying a change is done, reread it and check
   that every link and file name resolves.
@@ -18,8 +19,8 @@ AI agents can load. Contents are Markdown and a few YAML examples: `IPAC-MANIFES
 
 ## Branches and pull requests
 
-- One change per branch and pull request, against `main`: `type/KEY-short-slug`, title
-  `type: KEY imperative subject`.
+- One change per branch and pull request, against `main`: `type/short-slug`, title
+  `type: imperative subject`. There is no ticket key, as the history here shows.
 - No `Co-Authored-By` lines. Never push to `main` without the owner's yes.
 
 ## Read when
